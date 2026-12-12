@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Papizzo Pizzaria & Restaurante · Jacarepaguá, Rio de Janeiro</title>
+<meta name="claude:search" content="Site da Papizzo Pizzaria & Restaurante, em Jacarepaguá (Rio de Janeiro), aberto desde 1975. Mostra o cardápio em fotos com filtros (pizzas, pratos, sobremesas, vinhos), quem somos, telefone, endereço e botão de pedido online. Visual em dourado e marrom, com animações.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="icon" type="image/png" href="img/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Abril+Fatface&family=Figtree:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header id="top">
+ <div class="wrap bar">
+  <a class="brand" href="#inicio" aria-label="Papizzo, início">
+   <img src="img/logo.png" alt="Logo Papizzo Pizzaria & Restaurante">
+   <span><b>Papizzo</b><small>pizzaria &amp; restaurante</small></span>
+  </a>
+  <nav>
+   <a href="#sobre">Quem somos</a>
+   <a href="#cardapio">Cardápio</a>
+   <a href="#contato">Contato</a>
+   <a class="btn primary" href="https://pedido.anota.ai/loja/papizzo-1" target="_blank" rel="noopener">Pedir online</a>
+  </nav>
+ </div>
+</header>
+
+<main>
+<section class="hero" id="inicio">
+ <div class="wrap">
+  <div>
+   <h1><span><i>Pizza no forno,</i></span><span><i>mesa cheia,</i></span><span><i>desde 1975.</i></span></h1>
+   <p>Pizzas de massa fina, pratos para dividir e sobremesas para fechar bem a noite, em Jacarepaguá.</p>
+   <div class="cta">
+    <a class="btn primary" href="https://pedido.anota.ai/loja/papizzo-1" target="_blank" rel="noopener">Fazer pedido</a>
+    <a class="btn ghost" href="#cardapio">Ver o cardápio</a>
+   </div>
+  </div>
+  <div class="plate" role="link" tabindex="0" aria-label="Ver o cardápio" title="Ver o cardápio" onclick="document.getElementById('cardapio').scrollIntoView({behavior:'smooth'})" onkeydown="if(event.key==='Enter'){document.getElementById('cardapio').scrollIntoView({behavior:'smooth'})}"><img src="img/pizza-de-presunto-e-manjericao.jpg" alt="Pizza de presunto, muçarela e manjericão"><div class="badge">desde<br>1975</div></div>
+ </div>
+</section>
+
+<section class="sobre" id="sobre">
+ <div class="wrap">
+  <div class="rv">
+   <h2>Quem somos</h2>
+   <p>A Papizzo é uma das melhores pizzarias de Jacarepaguá, localizada na Freguesia, que recebe famílias e amigos desde 1975. Aqui a mesa é dividida entre pizzas de massa fina, pratos fartos, petiscos, sobremesas e uma boa carta de vinhos.</p>
+   <p>Peça já no cardápio online e receba em sua casa, ou <a href="tel:+552124253335" style="color:var(--gold2);font-weight:700">ligue e reserve sua mesa</a>.</p>
+   <div class="facts"><div><b>1975</b>ano de fundação</div><div><b>Salão</b>e pedido online</div></div>
+  </div>
+  <div class="pics rv">
+   <figure class="a"><img src="img/fachada-papizzo.jpg" alt="Fachada da Papizzo à noite" loading="lazy"><figcaption>Nossa casa</figcaption></figure>
+   <figure class="b"><img src="img/salao-papizzo.jpg" alt="Parede de madeira do salão com quadros" loading="lazy"><figcaption>Nosso salão</figcaption></figure>
+  </div>
+ </div>
+</section>
+
+<section class="menu" id="cardapio">
+ <div class="wrap">
+  <div class="head rv">
+   <div><h2>Do forno à sobremesa</h2><p>Um pouco do que você encontra na Papizzo. Para ver preços e todas as opções, abra o cardápio online.</p></div>
+   <div class="chips" id="chips" role="group" aria-label="Filtrar por categoria"></div>
+  </div>
+  <div class="grid" id="grid"></div>
+  <p style="text-align:center;margin-top:44px"><a class="btn dark" href="https://pedido.anota.ai/loja/papizzo-1" target="_blank" rel="noopener">Abrir cardápio completo</a></p>
+ </div>
+</section>
+
+<section class="contato" id="contato">
+ <div class="wrap">
+  <div class="rv"><h2>Fale com a gente</h2></div>
+  <div class="cards3">
+   <div class="info rv">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>
+    <h3>Telefone</h3><p>(21) 2425-3335</p>
+    <a class="l" href="tel:+552124253335">Ligar agora</a>
+   </div>
+   <div class="info rv">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.5C5 14.800 12 21 12 21z"/><circle cx="12" cy="9.500" r="2.500"/></svg>
+    <h3>Endereço</h3><p>Av. Geremário Dantas, 1180<br>Freguesia, Jacarepaguá<br>Rio de Janeiro, RJ · CEP 22760-401</p>
+    <a class="l" href="https://maps.app.goo.gl/sh82htYBAmvFmtYw9" target="_blank" rel="noopener">Abrir no Google Maps</a>
+   </div>
+   <div class="info rv">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h2l2.500 11h11L20 8H6"/><circle cx="9" cy="19.500" r="1.200"/><circle cx="17" cy="19.500" r="1.200"/></svg>
+    <h3>Pedido online</h3><p>Escolha seus pratos no cardápio digital e peça sem sair de casa.</p>
+    <a class="l" href="https://pedido.anota.ai/loja/papizzo-1" target="_blank" rel="noopener">Abrir cardápio digital</a>
+   </div>
+  </div>
+  <div class="big rv">
+   <h2>Bateu a fome?</h2>
+   <a class="btn dark" href="https://pedido.anota.ai/loja/papizzo-1" target="_blank" rel="noopener">Peça agora</a>
+  </div>
+ </div>
+</section>
+</main>
+
+<footer>
+ <img src="img/logo.png" alt="Papizzo">
+ <p>Papizzo Pizzaria &amp; Restaurante · Desde 1975 · Jacarepaguá, Rio de Janeiro</p>
+ <p class="legal"><button type="button" data-open="termos">Termos de uso</button><button type="button" data-open="cookies">Política de cookies</button></p>
+ <dialog id="termos" aria-labelledby="tt"><h2 id="tt">Termos de uso</h2>
+  <h3>1. Sobre este site</h3><p>Este site apresenta a Papizzo Pizzaria &amp; Restaurante, seu cardápio em fotos e seus canais de contato. Ao navegar, você concorda com estes termos.</p>
+  <h3>2. Pedidos</h3><p>Os pedidos são feitos no cardápio digital da Anota AI, em ambiente externo a este site. Preços, prazos, formas de pagamento e entrega seguem as regras exibidas naquela página.</p>
+  <h3>3. Conteúdo</h3><p>As fotos servem como ilustração; ingredientes, apresentação e disponibilidade dos pratos podem variar. Textos, logo e imagens pertencem à Papizzo e não podem ser copiados sem autorização.</p>
+  <h3>4. Informações de contato</h3><p>Fazemos o possível para manter telefone e endereço atualizados. Em caso de dúvida, confirme por telefone antes de ir ao restaurante.</p>
+  <h3>5. Links externos</h3><p>Links para Google Maps e Anota AI levam a sites de terceiros, com termos e políticas próprios.</p>
+  <h3>6. Alterações</h3><p>Estes termos podem ser atualizados a qualquer momento, e a versão vigente é a publicada nesta página.</p>
+  <button class="btn primary x" type="button" data-close>Fechar</button></dialog>
+ <dialog id="cookies" aria-labelledby="ct"><h2 id="ct">Política de cookies</h2>
+  <h3>O que usamos</h3><p>Guardamos no seu navegador apenas a sua escolha sobre cookies, para não perguntar de novo a cada visita. Não usamos cookies de publicidade neste site.</p>
+  <h3>Serviços de terceiros</h3><p>As fontes são carregadas do Google Fonts, e o cardápio digital (Anota AI) e o Google Maps podem usar cookies próprios quando você os abre.</p>
+  <h3>Como mudar sua escolha</h3><p>Você pode apagar os dados do site nas configurações do navegador a qualquer momento. O aviso aparecerá novamente.</p>
+  <button class="btn primary x" type="button" data-close>Fechar</button></dialog>
+ <div id="cb" role="region" aria-label="Aviso de cookies" hidden><p>Usamos cookies e armazenamento local para lembrar sua escolha e manter o site funcionando. <button class="lk" type="button" data-open="cookies">Saiba mais</button></p><button class="btn ghost" type="button" id="cn">Recusar</button><button class="btn primary" type="button" id="cy">Aceitar</button></div>
+</footer>
+
+<script src="js/script.js" defer></script>
+</body>
+</html>
